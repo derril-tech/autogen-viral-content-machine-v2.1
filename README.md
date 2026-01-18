@@ -1,8 +1,6 @@
 # 🚀 Viral Content Machine
 **Powered by OpenAI + Multi-Agent AI**
 
-🌐 **[View Live Application](https://autogen-viral-content-machine.vercel.app)**
-
 > **Transform a simple campaign brief into viral-ready content across X, LinkedIn, and Instagram. Watch four specialized AI agents collaborate in real-time to create platform-optimized posts, visual prompts, and posting schedules—all in seconds.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -204,8 +202,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://autogen-viral-content-machine.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/yourusername)
 
